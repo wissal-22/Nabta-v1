@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#eaf4d8"/><stop offset="1" stop-color="#bad49a"/></linearGradient>
+    <radialGradient id="fruit" cx="35%" cy="30%"><stop stop-color="#bed05a"/><stop offset="1" stop-color="#557d2e"/></radialGradient>
+  </defs>
+  <rect width="120" height="120" rx="16" fill="url(#bg)"/>
+  <path d="M8 44q25-25 46-9M73 35q22-19 39-8M60 9v31" fill="none" stroke="#386d3c" stroke-width="4"/>
+  <ellipse cx="36" cy="64" rx="17" ry="23" fill="url(#fruit)" stroke="#456d32" stroke-width="2"/>
+  <ellipse cx="81" cy="62" rx="18" ry="24" fill="url(#fruit)" stroke="#456d32" stroke-width="2"/>
+  <path d="M37 41q-5-8-13-7m58 5q2-9 11-10" fill="none" stroke="#4c7034" stroke-width="3"/>
+  <g fill="#392d20"><circle cx="42" cy="60" r="3"/><circle cx="36" cy="68" r="2"/><circle cx="86" cy="57" r="3.2"/><circle cx="78" cy="67" r="2"/></g>
+  <g fill="none" stroke="#91633c" stroke-width="2"><path d="M39 58q8 2 3 9"/><path d="M84 55q9 4 2 11"/></g>
+</svg>
